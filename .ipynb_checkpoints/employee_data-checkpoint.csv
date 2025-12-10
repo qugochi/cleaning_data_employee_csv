@@ -1,0 +1,14 @@
+EmployeeID,FullName,Department,JoinDate,Salary,Email
+1001,John Smith,Engineering,2023-01-15,85000,john.smith@company.com
+1002,Jane Doe,Marketing,12/02/2023,62000,jane.doe@company.com
+1003,Bob Johnson,Eng.,2023-03-10,90000,bob.j@company.com
+1004,Sarah Williams,HR,14-04-2023,$60000,sarah.w@company
+1005,Michael Brown,IT,2023-05-20,75000,michael.brown@company.com
+1001,John Smith,Engineering,2023-01-15,85000,john.smith@company.com
+1006,Emily Davis,Marketing,06/15/2023,65000,emily.d@company.com
+1007,,Sales,,55000,
+1008,David Wilson,It,2023-08-01,78000,david.wilson@company.com
+1009,Lisa Thomas,Finance,2023-09-10,NaN,lisa.t@company.com
+1010,Paul White,Engineering,2023/10/05,88000,paul.white@company.com
+1011,Mark Lee,Sales,2023-11-15,-5000,mark.lee@company.com
+1012,Jennifer Clark,HR,Dec 1 2023,60000,jennifer.c@company.com
